@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: moli-carrete
+category: files
+name: Carrete
+version: "0.1.0"
+tagline: Tus fotos ordenadas, con chips y sin repetidas
+description: >-
+  Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
+  tipo y temas. Encuentra las repetidas por su contenido y las aparta para que las revises:
+  nunca borra ni mueve ningún archivo. Todo funciona dentro de tu NAS, sin internet.
+developer: Maria
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 4300
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: "Primera versión, para probar con fotos de prueba."
+submitter: Maria
+submission: ""

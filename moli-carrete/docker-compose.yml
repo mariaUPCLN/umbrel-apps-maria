@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: moli-carrete_web_1
+      APP_PORT: 4300
+      # Sin PROXY_AUTH_ADD: hace falta tu usuario de Umbrel para entrar.
+
+  web:
+    image: ghcr.io/mariaupcln/carrete-nas:v0.1.0
+    restart: on-failure
+    user: "1000:1000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    environment:
+      FOTOS: /fotos
+      DATOS: /datos
+      REVISAR_MIN: "60"
+    volumes:
+      # Tus archivos de Umbrel, en SOLO LECTURA (:ro): la app no puede cambiar ni borrar nada.
+      - ${UMBREL_ROOT}/home:/fotos:ro
+      # Índice, miniaturas y lista de apartadas.
+      - ${APP_DATA_DIR}/data:/datos
