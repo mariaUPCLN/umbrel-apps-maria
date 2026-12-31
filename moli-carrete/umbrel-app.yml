@@ -2,7 +2,7 @@ manifestVersion: 1
 id: moli-carrete
 category: files
 name: Carrete
-version: "0.1.0"
+version: "0.1.1"
 tagline: Tus fotos ordenadas, con chips y sin repetidas
 description: >-
   Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
@@ -18,6 +18,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Primera versión, para probar con fotos de prueba."
+releaseNotes: "Arregla el arranque (carpeta de datos) y analiza las fotos más despacio para no calentar el NAS."
 submitter: Maria
 submission: ""
