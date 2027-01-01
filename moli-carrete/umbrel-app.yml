@@ -2,7 +2,7 @@ manifestVersion: 1
 id: moli-carrete
 category: files
 name: Carrete
-version: "0.2.7"
+version: "0.2.8"
 tagline: Tus fotos ordenadas, con chips y sin repetidas
 description: >-
   Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
@@ -19,6 +19,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "En «Fotos duplicadas» y «Fotos flojas», pulsa una foto para verla en grande, pasar a las demás con las flechas y marcarla sin salir. Miniaturas más grandes. En «Fotos duplicadas», «Comparar lado a lado» enseña dos fotos con el mismo zoom."
+releaseNotes: "Los vídeos se reproducen en el navegador: en la foto abierta, al verlos en grande y al comparar. Los MP4 antiguos se preparan la primera vez que los abres. Los vídeos llevan ▶ y su duración."
 submitter: Maria
 submission: ""
