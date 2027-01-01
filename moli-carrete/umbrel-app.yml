@@ -2,7 +2,7 @@ manifestVersion: 1
 id: moli-carrete
 category: files
 name: Carrete
-version: "0.2.1"
+version: "0.2.2"
 tagline: Tus fotos ordenadas, con chips y sin repetidas
 description: >-
   Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
@@ -19,6 +19,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Fotos flojas; repetidas juntas con la recomendada y opción de eliminarlas para siempre (siempre pregunta antes); guardado más seguro ante cortes de luz; tras el calor sigue a 65 °C."
+releaseNotes: "Nueva pantalla «Fotos duplicadas»: cada grupo junto con la recomendada; marcas, ajustas y eliminas ahí mismo (siempre pregunta antes). Fotos flojas; guardado más seguro ante cortes de luz; tras el calor sigue a 65 °C."
 submitter: Maria
 submission: ""
