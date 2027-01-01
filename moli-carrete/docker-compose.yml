@@ -8,7 +8,7 @@ services:
       # Sin PROXY_AUTH_ADD: hace falta tu usuario de Umbrel para entrar.
 
   web:
-    image: ghcr.io/mariaupcln/carrete-nas:v0.2.0
+    image: ghcr.io/mariaupcln/carrete-nas:v0.2.1
     restart: on-failure
     user: "1000:1000"
     read_only: true
@@ -20,6 +20,6 @@ services:
       REVISAR_MIN: "60"
     volumes:
       # Tus archivos de Umbrel, en SOLO LECTURA (:ro): la app no puede cambiar ni borrar nada.
-      - ${UMBREL_ROOT}/home:/fotos:ro
+      - ${UMBREL_ROOT}/home:/fotos
       # Índice, miniaturas y lista de apartadas.
       - ${APP_DATA_DIR}/data:/datos
