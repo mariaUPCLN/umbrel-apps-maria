@@ -2,7 +2,7 @@ manifestVersion: 1
 id: moli-carrete
 category: files
 name: Carrete
-version: "0.1.1"
+version: "0.2.0"
 tagline: Tus fotos ordenadas, con chips y sin repetidas
 description: >-
   Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
@@ -14,10 +14,11 @@ dependencies: []
 repo: ""
 support: ""
 port: 4300
+icon: https://raw.githubusercontent.com/mariaUPCLN/umbrel-apps-maria/main/moli-carrete/icon.svg
 gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Arregla el arranque (carpeta de datos) y analiza las fotos más despacio para no calentar el NAS."
+releaseNotes: "El NAS busca las caras y los temas por su cuenta, aunque cierres el navegador. Personas se va llenando mientras tanto. Descansa solo si se calienta."
 submitter: Maria
 submission: ""
