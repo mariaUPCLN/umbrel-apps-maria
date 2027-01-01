@@ -2,7 +2,7 @@ manifestVersion: 1
 id: moli-carrete
 category: files
 name: Carrete
-version: "0.2.5"
+version: "0.2.7"
 tagline: Tus fotos ordenadas, con chips y sin repetidas
 description: >-
   Carrete lee tus fotos del NAS en solo lectura y las ordena por año, lugar, personas,
@@ -19,6 +19,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "Temperatura igual que la de Umbrel: descansa a 80 °C y sigue a 65 °C, y usa como mucho medio núcleo. Flechas para pasar de foto sin cerrarla. «Fotos duplicadas» se abre al momento y solo compara las fotos nuevas. «Fotos flojas»: marcar de 10 en 10 y eliminar. Fuera «Apartadas» y «Repetidas»: lo apartado vuelve a verse."
+releaseNotes: "En «Fotos duplicadas» y «Fotos flojas», pulsa una foto para verla en grande, pasar a las demás con las flechas y marcarla sin salir. Miniaturas más grandes. En «Fotos duplicadas», «Comparar lado a lado» enseña dos fotos con el mismo zoom."
 submitter: Maria
 submission: ""
