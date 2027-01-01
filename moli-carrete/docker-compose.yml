@@ -8,8 +8,9 @@ services:
       # Sin PROXY_AUTH_ADD: hace falta tu usuario de Umbrel para entrar.
 
   web:
-    image: ghcr.io/mariaupcln/carrete-nas:v0.2.2
+    image: ghcr.io/mariaupcln/carrete-nas:v0.2.5
     restart: on-failure
+    cpus: 0.5 # tope fijo: como mucho medio núcleo, para que el Mac mini no se caliente
     user: "1000:1000"
     read_only: true
     tmpfs:
@@ -18,8 +19,10 @@ services:
       FOTOS: /fotos
       DATOS: /datos
       REVISAR_MIN: "60"
+      VIPS_CONCURRENCY: "1"
+      UV_THREADPOOL_SIZE: "2"
     volumes:
-      # Tus archivos de Umbrel, en SOLO LECTURA (:ro): la app no puede cambiar ni borrar nada.
+      # Tus archivos de Umbrel. Carrete solo borra las fotos que tú marques y confirmes.
       - ${UMBREL_ROOT}/home:/fotos
       # Índice, miniaturas y lista de apartadas.
       - ${APP_DATA_DIR}/data:/datos
